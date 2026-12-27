@@ -54,9 +54,9 @@ export const WEDDING_CONFIG = {
     mapsUrl: 'https://maps.app.goo.gl/yTAqq3sf8WSuriW49',
   },
   audio: {
-    enabled: false,
+    enabled: true,
     src: '/audio/wedding-theme.mp3',
-    label: { en: 'Royal Ambient', hi: 'मंगल धुन' },
+    label: { en: 'Krishna Flute', hi: 'कृष्ण बांसुरी' },
   },
   studio: {
     routePath: '/studio',
