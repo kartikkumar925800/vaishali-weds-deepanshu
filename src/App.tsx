@@ -106,8 +106,7 @@ export function App() {
         <ScrollProgress />
 
         <div className="relative w-full">
-          <div className="fixed right-4 top-4 z-40 flex items-center gap-2 md:absolute md:right-5 md:top-5">
-            <AudioToggle playing={isPlaying} language={language} onToggle={toggleAudio} />
+          <div className="absolute right-4 top-4 z-30">
             <LanguageToggle language={language} onToggle={toggleLanguage} />
           </div>
 
@@ -119,6 +118,15 @@ export function App() {
           <ChutkiCard language={language} />
           <FamilyFooter language={language} onReplayOpening={handleReplayOpening} />
         </div>
+
+        {revealStarted && (
+          <div
+            className="fixed bottom-5 right-5 z-40 md:bottom-7 md:right-7"
+            style={{ paddingBottom: 'env(safe-area-inset-bottom, 0px)' }}
+          >
+            <AudioToggle playing={isPlaying} language={language} onToggle={toggleAudio} />
+          </div>
+        )}
 
         {!doorsRemoved && (
           <PalaceDoorIntro

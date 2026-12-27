@@ -15,7 +15,7 @@ export function AudioToggle({ playing, language, onToggle }: AudioToggleProps) {
       type="button"
       onClick={onToggle}
       aria-label={playing ? 'Mute music' : `Play ${WEDDING_CONFIG.audio.label[language]}`}
-      className="relative inline-flex h-10 w-10 items-center justify-center rounded-full border border-gold-champagne/50 bg-emerald-obsidian/80 text-gold-soft shadow-gold transition hover:border-gold-champagne"
+      className="relative inline-flex h-11 w-11 items-center justify-center rounded-full border border-gold-champagne/45 bg-emerald-obsidian/90 text-gold-soft shadow-[0_8px_28px_rgba(0,0,0,0.5)] backdrop-blur-sm transition hover:border-gold-champagne active:scale-95"
     >
       {playing && (
         <span
